@@ -1,0 +1,8 @@
+fn main() {
+    if cfg!(target_os = "macos") {
+        cc::Build::new().file("src/c/utun.c").compile("utun");
+    }
+    if cfg!(target_os = "linux") {
+        cc::Build::new().file("src/c/tun.c").compile("tun");
+    }
+}

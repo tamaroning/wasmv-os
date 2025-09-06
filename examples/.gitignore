@@ -1,0 +1,3 @@
+*.wasm
+*.wat
+!wasmedge_hyper_*.wasm

@@ -1,0 +1,5 @@
+.vscode/
+.cursor/
+.cursorignore
+
+target/

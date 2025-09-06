@@ -1,0 +1,13 @@
+[package]
+name = "wasmv_tun"
+version = "0.1.0"
+authors = [
+    "Raiki Tamura"
+    ]
+edition = "2021"
+license = "MIT"
+
+[dependencies]
+
+[build-dependencies]
+cc = "1.0.3"
